@@ -1,0 +1,2 @@
+# Optional: enables battery / RAM in "system info". The agent runs fine without it.
+psutil>=5.9
